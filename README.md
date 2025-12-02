@@ -33,19 +33,19 @@ Researchers wishing to replicate the analysis must request access to the followi
 
 This repository includes the following R scripts:
 
-1.  **`PlaceboResponder_RH_revised.R`**
+1.  **`PlaceboResponder.R`**
     * The core algorithm of the SOLPCS method. It performs:
         * Step I: Estimation of individual decline rates using Linear Mixed-effects Models (LMM).
         * Step II: Estimation of the rate parameter ($\gamma$) and its standard error.
         * Step III: Prediction of long-term trajectories using Ordinary Differential Equations (ODEs) and calculation of 95% confidence intervals.
 
-2.  **`Conduct_for_PlaceboResponder_RH_revised.R`**
+2.  **`Conduct_for_PlaceboResponder.R`**
     * The main execution script. It sets up the analysis parameters (e.g., outcomes, risk factors) and runs the core algorithm iteratively.
 
-3.  **`PlaceboResponder_RH_sensitivity.R`**
+3.  **`PlaceboResponder_sens.R`**
     * The script for **sensitivity analysis** to address trial heterogeneity. It incorporates 'trial' as a fixed effect in the Step I mixed-effects model to verify the robustness of the findings.
 
-4.  **`plot_RH_revised_20250807.R`**
+4.  **`plot.R`**
     * The visualization script for generating the trajectory plots (Figures 1-4) with 95% confidence intervals (shaded ribbons), using the Okabe-Ito color palette for accessibility.
 
 ## System Requirements & Dependencies
